@@ -1,0 +1,6 @@
+# Configuration Reference: <https://aspiz.uk/goboscript/docs/configuration.html>
+
+# Костюм белки — картинка 316x294, в библиотеке Scratch она в двойном
+# разрешении (bitmapResolution = 2), поэтому и здесь ставим 2: на сцене
+# белка будет 158x147, как в самом Scratch.
+bitmap_resolution = 2

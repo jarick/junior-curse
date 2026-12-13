@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Список дважды</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #ffffff; }
+  body { font-family: "Segoe UI", Arial, sans-serif; }
+  .wrap { display: inline-block; padding: 30px 36px 34px; background: #ffffff; }
+  h1 { font-size: 34px; margin: 0 0 8px; color: #1b2a4a; }
+  .story { font-size: 21px; line-height: 1.35; color: #44506b; margin: 0 0 26px; max-width: 980px; }
+  .mermaid { margin: 0; }
+  .trace { margin-top: 30px; }
+  .cap { font-size: 18px; color: #6b7690; margin: 0 0 10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Список дважды</h1>
+  <p class="story">Кот берёт список чисел и дописывает его в конец того же списка. Получается вдвое длиннее.</p>
+  <pre class="mermaid">
+flowchart TD
+    Start(["Зелёный флажок"]) --> A["Показать список"]
+    A --> B["Запомнить, сколько чисел было"]
+    B --> C["Взять первое число"]
+    C --> D{"Ещё остались числа?"}
+    D -->|"да"| E["Дописать число в конец списка"]
+    E --> F["Взять следующее число"]
+    F --> D
+    D -->|"нет"| G(["Список стал вдвое длиннее"])
+
+  </pre>
+  <p class="cap trace">Что происходит со списком:</p>
+  <pre class="mermaid">
+flowchart LR
+    T1["1, 2, 3"] --> T2["1, 2, 3, 1"] --> T3["1, 2, 3, 1, 2"] --> T4["1, 2, 3, 1, 2, 3"]
+  </pre>
+</div>
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({
+    startOnLoad: true,
+    theme: 'base',
+    themeVariables: {
+      fontFamily: '"Segoe UI", Arial, sans-serif',
+      fontSize: '20px',
+      primaryColor: '#eaf2ff',
+      primaryBorderColor: '#4a6fa5',
+      primaryTextColor: '#1b2a4a',
+      lineColor: '#4a6fa5',
+      secondaryColor: '#fff3d6',
+      tertiaryColor: '#eef7ec'
+    },
+    flowchart: { htmlLabels: false, curve: 'basis', nodeSpacing: 45, rankSpacing: 60, padding: 14 }
+  });
+</script>
+</body>
+</html>

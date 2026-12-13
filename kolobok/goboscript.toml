@@ -1,0 +1,4 @@
+# Configuration Reference: <https://aspiz.uk/goboscript/docs/configuration.html>
+
+# Костюм колобка — векторный рисунок kolobok.svg.
+# Растровых картинок в проекте нет, поэтому bitmap_resolution не нужен.

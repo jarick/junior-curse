@@ -1,0 +1,41 @@
+﻿Номер,Ссылка,Папка,Название,Решено ли
+1,https://acmp.ru/index.asp?main=task&id_task=108,telephone,Неглухой телефон,нет
+2,своя задача,hello_click,Кот здоровается,нет
+3,своя задача,meow,Кот мяукает,нет
+4,https://acmp.ru/index.asp?main=task&id_task=1,aplusb,Кот складывает числа,нет
+5,https://acmp.ru/index.asp?main=task&id_task=903,beads,Кот прибавляет единицу,нет
+6,своя задача,tail,Кот машет хвостом,нет
+7,своя задача,hide,Кот в прятки,нет
+8,своя задача,dice,Кот бросает кубик,нет
+9,своя задача,bounce,Кот и мячик,нет
+10,своя задача,greet,Кот здоровается по-своему,нет
+11,своя задача,double,Кот удваивает число,нет
+12,https://acmp.ru/index.asp?main=task&id_task=25,compare,Кот сравнивает числа,нет
+13,https://acmp.ru/index.asp?main=task&id_task=195,paint,Папин забор,нет
+14,https://acmp.ru/index.asp?main=task&id_task=766,nuts,Белочкины орешки,нет
+15,https://acmp.ru/index.asp?main=task&id_task=61,squirrels,Белки и шишки,нет
+16,https://acmp.ru/index.asp?main=task&id_task=755,strawberry,Земляника,нет
+17,https://acmp.ru/index.asp?main=task&id_task=106,coins,Монетки,нет
+18,https://acmp.ru/index.asp?main=task&id_task=149,reverse,Разворот,нет
+19,https://acmp.ru/index.asp?main=task&id_task=324,palindrome,Число-перевёртыш,нет
+20,https://acmp.ru/index.asp?main=task&id_task=81,watermelon,Арбузы,нет
+21,своя задача,arrows,Кот слушается стрелок,нет
+22,своя задача,rain,Кот и дождик,нет
+23,своя задача,kolobok,Колобок катится,нет
+24,своя задача,sort,Кот сортирует числа,нет
+25,https://acmp.ru/index.asp?main=task&id_task=21,cats,Три кота и конфеты,нет
+26,https://acmp.ru/index.asp?main=task&id_task=33,candies,Котята и конфеты,нет
+27,https://acmp.ru/index.asp?main=task&id_task=773,gulliver,Белки и орешки,нет
+28,https://acmp.ru/index.asp?main=task&id_task=754,bears,Три медведя и весы,нет
+29,https://acmp.ru/index.asp?main=task&id_task=970,cards,Перестановка чисел,нет
+30,своя задача,matryoshka,Матрёшка,нет
+31,своя задача,echo,Эхо,нет
+32,своя задача,dictionary,Кот собирает словарь,нет
+33,своя задача,counter,Кот собирает счётчик,нет
+34,https://leetcode.com/problems/concatenation-of-array/,twice,Кот удваивает список,нет
+35,https://leetcode.com/problems/contains-duplicate/description/,contains_duplicate,Кот ищет одинаковые числа,нет
+36,https://leetcode.com/problems/valid-anagram/description/,valid_anagram,Кот сравнивает слова,нет
+37,https://leetcode.com/problems/two-sum/description/,two_sum,Кот ищет два числа,нет
+38,https://leetcode.com/problems/longest-common-prefix/description/,common_prefix,Кот ищет общее начало,нет
+39,https://leetcode.com/problems/remove-element/description/,remove_element,Кот убирает лишнее число,нет
+40,https://leetcode.com/problems/majority-element/description/,majority_element,Кот ищет самое частое число,нет
